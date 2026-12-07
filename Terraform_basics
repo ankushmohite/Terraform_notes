@@ -1,0 +1,41 @@
+Terraform is an IaC tool that helps us create cloud resources like EC2, VPC, S3, and security groups automatically instead of creating them manually through the AWS Console.
+Terraform helps us to manage resources easily.
+
+Every cloud provider has its own IaC tool, but Terraform supports multiple clouds. We can manage cloud platforms like AWS, Azure, and GCP using a single tool, so we don't need to learn different IaC tools for every cloud.
+
+
+## Block:
+
+resource block: We use a resource block to create and manage infrastructure resources, such as EC2 instances, S3 buckets.
+
+resource block:
+
+block               parameters (resource_type)
+---------           ---------------         
+resource            aws_instance  my_inst  { ## my_inst --> resource name identifier.
+
+         argument
+
+}
+
+
+Output block: Used to display resource information.
+variable block: Used to pass dynamic values into Terraform code.
+
+## Commands.
+
+terraform init -->	Initialize Terraform.
+terraform validate -->	Check configuration errors.
+terraform plan -->     	use for dry run.
+terraform apply -->	Create or update infrastructure.
+terraform destroy -->	Delete Terraform-managed infrastructure.
+
+
+
+
+terraform.tf – Specifies which AWS provider and version Terraform needs.
+
+provider.tf – Configures the AWS provider and region where resources will be created.
+
+
+Interpolation: Interpolation is a way in which you can extract values from terraform block.
