@@ -33,9 +33,9 @@ terraform destroy -->	Delete Terraform-managed infrastructure.
 
 
 
-terraform.tf – Specifies which AWS provider and version Terraform needs.
+terraform.tf – Specifies AWS provider and version Terraform needs.
 
-provider.tf – Configures the AWS provider and region where resources will be created.
+provider.tf – Configures the AWS provider and region.
 
 
 Interpolation: Interpolation is a way in which you can extract values from terraform block.
